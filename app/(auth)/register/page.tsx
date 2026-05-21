@@ -7,9 +7,6 @@ import * as Yup from "yup"
 
 const validationSchema = Yup.object({
   email: Yup.string().email("Invalid email").required("Email is required"),
-  username: Yup.string()
-    .min(2, "Username must be at least 2 characters")
-    .required("Username is required"),
   password: Yup.string()
     .min(8, "Password must be at least 8 characters")
     .required("Password is required"),
@@ -67,12 +64,6 @@ const RegisterPage = () => {
           primaryActionLabel="Register"
           onSubmit={handleSubmit}
           formFields={[
-            {
-              name: "username",
-              label: "Username",
-              type: "text",
-              placeholder: "Enter your username",
-            },
             {
               name: "email",
               label: "Email",

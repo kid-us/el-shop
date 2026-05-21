@@ -2,7 +2,7 @@ import ProductCard from "@/components/product-card"
 
 export default function Page() {
   return (
-    <div className="mt-10 sm:mt-20">
+    <div className="mt-8 px-4 sm:mt-16 sm:px-6">
       <h1 className="text-2xl font-semibold sm:text-3xl">EL Shop</h1>
       <h2 className="mt-2 text-lg font-medium sm:text-xl">
         Browse Our Products

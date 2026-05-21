@@ -17,7 +17,7 @@ const Navbar = () => {
   const [open, setOpen] = useState(false)
 
   return (
-    <div className="sticky top-0 z-10 flex items-center justify-between bg-white px-2 py-4 dark:bg-black sm:py-6">
+    <div className="sticky top-0 z-10 flex items-center justify-between bg-white px-2 py-4 sm:py-6 dark:bg-black">
       {/* Logo */}
       <Link href="/" className="flex items-center gap-3 sm:gap-4">
         <div className="grid h-9 w-10 place-items-center rounded bg-primary text-primary-foreground sm:h-10 sm:w-11">
@@ -88,9 +88,7 @@ const Navbar = () => {
 
               <div className="px-3 py-2">
                 <p className="text-sm font-semibold">Jon Doe</p>
-                <p className="text-xs text-muted-foreground">
-                  jon@example.com
-                </p>
+                <p className="text-xs text-muted-foreground">jon@example.com</p>
               </div>
 
               <Separator className="my-2" />

@@ -1,6 +1,7 @@
 import { Geist_Mono, Cabin } from "next/font/google"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import { QueryProvider } from "@/components/query-provider"
 import { cn } from "@/lib/utils"
 import { Metadata } from "next"
 
@@ -31,8 +32,11 @@ export default function RootLayout({
       className={cn("antialiased", fontMono.variable, cabin.variable)}
     >
       <body>
-        <ThemeProvider>
-          {children}</ThemeProvider>
+        <QueryProvider>
+          <ThemeProvider>
+            {children}
+          </ThemeProvider>
+        </QueryProvider>
       </body>
     </html>
   )
